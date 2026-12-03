@@ -20,7 +20,7 @@
     "@angular/platform-browser-dynamic": "^21.2.19",
     "@angular/router": "^21.2.26",
     "@angular/localize": "^21.2.26",
-    "@aws-sdk/client-cognito-identity-provider": "^3.1179.0",
+    "@aws-sdk/client-cognito-identity-provider": "^3.1180.0",
     "@popperjs/core": "^2.11.6",
     "@types/crypto-js": "^4.1.1",
     "@types/paho-mqtt": "^1.0.6",
